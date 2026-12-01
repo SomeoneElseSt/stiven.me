@@ -1,2 +1,4 @@
-/blog/capabilities /blog/deadweightloss/ 301
-/blog/capabilities/* /blog/deadweightloss/:splat 301
+/blog/capabilities /blog/dwl/ 301
+/blog/capabilities/* /blog/dwl/:splat 301
+/blog/deadweightloss /blog/dwl/ 301
+/blog/deadweightloss/* /blog/dwl/:splat 301
